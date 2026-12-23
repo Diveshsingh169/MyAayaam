@@ -14,6 +14,7 @@ type DataTableProps<T> = {
   getRowKey: (row: T) => string | number;
   emptyMessage?: string;
   className?: string;
+  tableClassName?: string;
 };
 
 export default function DataTable<T>({
